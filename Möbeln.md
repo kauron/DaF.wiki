@@ -1,0 +1,17 @@
+* die Badewanne
+* das Bett
+* die Decke
+* der Kühlschrank
+* das Regal
+* die Matratze
+* die Schrankwand
+* der Spiegel
+* der Stuhl
+* der Tisch
+* der Schreibtisch
+* der Herd
+* der Sessel
+* das Sofa
+* der Couch
+* der Teppich
+* das Waschbecken
