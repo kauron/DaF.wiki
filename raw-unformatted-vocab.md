@@ -54,7 +54,8 @@ Wie buchstabiert man das? -> how do you spell that?
 
 die Nümmer -> the number
 
-Bestimmter Artikel -> determinado (articulo)
+Bestimmter Artik
+el -> determinado (articulo)
 
 Komposita Wörter
 Grundwort -> 'main' word
@@ -143,3 +144,8 @@ klein -> kleiner
 teuer -> teuerer
 billig -> billiger
 hoch -> hoeher
+
+(sich)(für) etwas vorbereiten -> Vorbereitung -> preparation
+mündliche -> oral
+aussehen -> tener aspecto / como es algo
+das Aussehen -> el aspecto
