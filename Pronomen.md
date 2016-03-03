@@ -1,4 +1,4 @@
-|Pers. Nominativ|Pers. Akkusativ|Pers. Dativ|
+|Pers. Nominativ|Pers. Akkusativ|Pers. Dativ|Reflexiv|
 |:-:|:-:|:-:|:-:|
 |ich|mich|mir|mich|
 |du|dich|dir|dich|
