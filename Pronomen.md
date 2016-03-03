@@ -1,7 +1,7 @@
 |Pers. Nominativ|Pers. Akkusativ|Pers. Dativ|Reflexiv|
 |:-:|:-:|:-:|:-:|
-|ich|mich|mir|mich|
-|du|dich|dir|dich|
+|ich|mich|mir|mich/mir|
+|du|dich|dir|dich/dir|
 |er|ihn|ihm|sich|
 |sie|sie|ihr|sich|
 |es|es|ihm|sich|
