@@ -1,0 +1,5 @@
+ - schmerzen -> doler algo
+ - weh tun -> hacer dolor
+ - Fieber haben
+ - Schnupfen haben -> to have a cold
+ - Bodyparts (link here)
