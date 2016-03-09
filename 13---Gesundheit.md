@@ -2,4 +2,4 @@
  - weh tun -> hacer dolor
  - Fieber haben
  - Schnupfen haben -> to have a cold
- - Körperteile
+ - [Körperteile](https://github.com/kauron/DaF/wiki/K%C3%B6rperteile)
