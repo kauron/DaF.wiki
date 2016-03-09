@@ -1,0 +1,15 @@
+ - der Arm -> brazo
+ - der Bauch -> barriga
+ - der Kopf -> cabeza
+    - das Auge -> ojo
+    - das Ohr -> oído
+    - die Haare -> pelo
+    - der Mund -> boca
+    - die Zunge -> lengua
+    - der Hals -> cuello
+    - die Nase -> nariz
+    - die Zähne -> dientes
+ - der Finger -> dedo
+ - der Fuss -> pie
+ - die Hand -> mano
+ - das Bein > pierna
