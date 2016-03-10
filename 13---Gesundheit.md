@@ -10,8 +10,11 @@ Wie oft wirst du krank? - How often are you ill?
 häufig == oft
 
 Krankenkasse > seguro médico
+
 versichern > asegurar
+
 Beruf > trabajo-profesión
+
 sich fühlen > sentirse
 
 Hausartz > médico de cabecera
