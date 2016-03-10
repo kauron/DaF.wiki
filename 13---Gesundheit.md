@@ -10,3 +10,5 @@ Wie oft wirst du krank? - How often are you ill?
 häufig == oft
 
 Krankenkasse > seguro médico
+
+Hausartz > médico de cabecera
