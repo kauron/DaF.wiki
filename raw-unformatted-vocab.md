@@ -149,3 +149,9 @@ hoch -> hoeher
 mündliche -> oral
 aussehen -> tener aspecto / como es algo
 das Aussehen -> el aspecto
+
+
+
+Sehnsucht nach etwas
+sich sehnen nach + Dat
+jemanden vermissen
