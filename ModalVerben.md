@@ -24,8 +24,8 @@
 |     | Präsens | Präteritum | Konjunktiv II |
 | --- | --- | --- | --- |
 | ich | werde | wurde | würde |
-| du | werdest | wurdest | würdest |
-| er/sie/es | werde | wurde | würde |
+| du | wirdst | wurdest | würdest |
+| er/sie/es | wird | wurde | würde |
 | wir | werden | wurden | würden |
 | ihr | werdet | wurdet | würdet |
 | sie | werden | wurden | würden |
